@@ -940,6 +940,18 @@ Thus $\|x_i\|\ge1/4$ for every $i\ge2\ell^2$. Every subsequent step obeys the pr
 
 This completes the proof of the uniform bound and its sharpness.
 
+## Bounded gaps in the first exponent
+
+Ding, Liu and Xu [7] show that, for an infinite set $A\subseteq\mathbb N_0$, there exists a finite set $B$ such that $\{p^a q^b:a\in A,\ b\in B\}$ is complete if and only if $0\in A$ and $A$ has bounded gaps. This suggests a sharp analogue of the bound proved here: if $A$ contains $0$ and has gaps at most $H$, is
+
+$$
+\{p^a q^b:a\in A,\ 0\le b\le p^H-1\}
+$$
+
+complete whenever $p^H$ is sufficiently large?
+
+For $A=H\mathbb N_0$, this follows from our theorem by replacing the base $p$ with $p^H$. The cutoff $p^H-1$ could not be lowered uniformly: take $A=H\mathbb N_0$ and $q=p^H+1$, and apply the argument in Section 1 with base $p^H\ge3$. For an arbitrary such $A$, an additional argument is needed, since the expansion step above uses the availability of all sufficiently large $p$-exponents.
+
 ## References
 
 1. B. J. Birch, “Note on a problem of Erdős,” *Proceedings of the Cambridge Philosophical Society* **55** (1959), 370–373. [DOI: 10.1017/S0305004100034150](https://doi.org/10.1017/S0305004100034150).
@@ -953,3 +965,5 @@ This completes the proof of the uniform bound and its sharpness.
 5. J.-H. Fang and Y.-G. Chen, “A quantitative form of the Erdős–Birch theorem,” *Acta Arithmetica* **178** (2017), 301–311. [DOI: 10.4064/aa8434-10-2016](https://doi.org/10.4064/aa8434-10-2016).
 
 6. Z. Song and S. Yue, “A $2p-3$ upper bound for a bounded-exponent refinement of Erdős Problem 246,” preprint (2026). [DOI: 10.2139/ssrn.7406579](https://doi.org/10.2139/ssrn.7406579).
+
+7. Y. Ding, H. Liu and Z. Xu, “On the Birch–Erdős theorem with restricted exponents,” preprint. [ResearchGate](https://www.researchgate.net/publication/417086132_On_the_Birch-Erdos_theorem_with_restricted_exponents).
