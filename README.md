@@ -1,6 +1,6 @@
 # A sharp exponent bound in the Birch–Erdős theorem
 
-Let $p,q>1$ be coprime integers. Write $\operatorname{FS}_0(S)$ for the set of finite sums of distinct elements of $S$, including the empty sum. A set $S\subseteq\mathbb N$ is **complete** if $\operatorname{FS}_0(S)$ contains every sufficiently large positive integer.
+Let $p,q>1$ be coprime integers. Write $\mathrm{FS}_0(S)$ for the set of finite sums of distinct elements of $S$, including the empty sum. A set $S\subseteq\mathbb N$ is **complete** if $\mathrm{FS}_0(S)$ contains every sufficiently large positive integer.
 
 In 1959, Birch [1] proved that $\{p^a q^b:a,b\ge0\}$ is complete, answering a conjecture of Erdős. His paper also records Davenport's observation that the exponent $b$ can be bounded independently of the integer being represented. This leads to the question of how small that bound can be. Let $K(p,q)$ be the least nonnegative integer $K$ for which
 
